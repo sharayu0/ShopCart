@@ -33,7 +33,7 @@ async function loadProductsPage() {
         currentProducts = products;
 
         applyFiltersAndSort();
-        loadProductsByCategory(categories);
+        loadProductsByCategory();
         
         productsLoading.hidden = true;
 
@@ -145,7 +145,7 @@ function selectCategoryFromUrl() {
     }
 }
 
-function loadProductsByCategory(categories) {
+function loadProductsByCategory() {
     const radioButtons = categoryFilters.querySelectorAll('input[type="radio"]');
         
     radioButtons.forEach(radioButton => {

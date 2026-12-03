@@ -1,6 +1,6 @@
 import products from "../../data/products.json" with { type: "json" };
 
-export async function getProducts(categoryHandle = "") {
+export function getProducts(categoryHandle = "") {
     
     if (!categoryHandle) {
         return products;
@@ -14,7 +14,7 @@ export async function getProducts(categoryHandle = "") {
     return filteredProducts;
 }
 
-export async function getProductsByHandle(productHandle) {
+export function getProductsByHandle(productHandle) {
     const product = products.find(
         product => product.handle === productHandle
     );

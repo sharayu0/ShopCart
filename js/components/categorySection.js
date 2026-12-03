@@ -20,7 +20,7 @@ export function renderCategories(categories) {
                     </p>
                 </div>
 
-                <a href="categories.html" class="view-all-link">
+                <a href="products.html" class="view-all-link">
                     View All Categories →
                 </a>
 
@@ -36,7 +36,7 @@ export function renderCategories(categories) {
                     <div class="category-track"></div>
                 </div>
 
-                <button class="slider-btn button-next" aria-label="Next  category">
+                <button class="slider-btn button-next" aria-label="Next category">
                     &#10095;
                 </button>
             </div>

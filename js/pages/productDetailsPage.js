@@ -150,7 +150,7 @@ addToCartBtn.addEventListener("click", async () => {
     const selectedQuantity = Number(quantity.value);
 
     try {
-        const cart = await addToCart(selectedVariant.id ,selectedQuantity);    
+        await addToCart(selectedVariant.id ,selectedQuantity);    
         await updateCartCount();
         alert("Product added to Cart");
 
